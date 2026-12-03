@@ -382,3 +382,12 @@ footer::before { background: linear-gradient(90deg,#ff7188,#d52e51,transparent);
 
 /* Resume details and document actions */
 .certificate-art{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:15px;padding:24px;background:radial-gradient(circle at 80% 10%,rgba(255,255,255,.55),transparent 34%),linear-gradient(135deg,#f5dce0,#e8bfbd);color:#351322}.certificate-art-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#fff8f4;font-size:23px;color:#a52747;box-shadow:0 5px 20px #35132218}.certificate-art-label{font-size:9px;font-weight:700;letter-spacing:2px}.cert-excel{background:radial-gradient(circle at 80% 10%,#ffffff99,transparent 34%),linear-gradient(135deg,#d7ecdf,#a6ceb5)}.cert-design{background:radial-gradient(circle at 80% 10%,#ffffff99,transparent 34%),linear-gradient(135deg,#e4dff5,#bbb0dc)}.cert-cyber{background:radial-gradient(circle at 80% 10%,#ffffff99,transparent 34%),linear-gradient(135deg,#d6e8f1,#9fc5d5)}.certificate-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:15px;padding-top:13px;border-top:1px solid #35132218}.certificate-actions a{font-size:10px;font-weight:700;color:#8e203b}.certificate-actions a:hover{text-decoration:underline;text-underline-offset:3px}.cv-download-panel{display:flex;align-items:center;justify-content:space-between;gap:25px;margin-top:30px;padding:25px 28px;background:linear-gradient(120deg,#511b31,#351322);border:1px solid #ffffff20}.cv-download-panel h3{margin:7px 0;font:600 21px var(--serif)}.cv-download-panel p{margin:0;color:#ead8de;font-size:11px;line-height:1.7}.cv-download-panel .certificate-year{color:#f4b6c1}@media(max-width:650px){.cv-download-panel{align-items:flex-start;flex-direction:column;padding:21px}.certificate-actions{gap:12px}}
+
+/* Three concise highlights per experience, project and credential. */
+.highlight-list,.certificate-points{padding-left:17px;margin:12px 0 0;font-size:10px;line-height:1.8}
+.highlight-list{color:#d0c5cc}
+.highlight-list li,.certificate-points li{padding-left:2px;margin-bottom:4px}
+.highlight-list li::marker{color:var(--gold)}
+.certificate-points{color:#596477;margin-top:10px;min-height:77px}
+.certificate-points li::marker{color:#a52747}
+@media(max-width:650px){.highlight-list{font-size:11px}.certificate-points{min-height:0}}
